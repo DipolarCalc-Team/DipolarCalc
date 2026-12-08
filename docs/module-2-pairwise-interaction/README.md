@@ -16,7 +16,7 @@
 
 The energy of intermolecular interactions is a quantitative measure for assessing the strength of supramolecular complexes formed as a result of non-covalent interactions between the FTAs of complex molecular ions with the formation of ionic and classical / non-classical hydrogen bonds. The main property of these interactions is their **reversibility**. In this case, molecules can form supramolecular structures with both anisotropic and isotropic properties at the same temperature, depending on the change in their structural and functional symmetry as a result of intermolecular interaction.
 
-The basic foundation for calculating the structural strength of supramolecular complexes — through polarizability and potential energy changes in modeling intermolecular interactions, taking into account the group interaction of atoms — is the calculated parameters of FTA polarization: the dipole moment of the chemical bond and the polarized state.
+The basic foundation for calculating the structural strength of supramolecular complexes — through of changes in dielectric susceptibility and potential energy changes in modeling intermolecular interactions, taking into account the group interaction of atoms — is the calculated parameters of FTA polarization: the dipole moment of the chemical bond and the polarized state.
 
 ---
 
