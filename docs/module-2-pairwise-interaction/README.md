@@ -33,7 +33,7 @@ $$
 For the pair **FTA₂ → FTA₁** (analogously):
 
 $$
-\chi_1 = \frac{4\pi P_1 q_1 (r_1+r_2)^2}{V_2 q_2 e - 4\pi P_1 q_1 (r_1+r_2)^2}.
+∆\chi_1 = \frac{4\pi P_1 q_1 (r_1+r_2)^2}{V_2 q_2 e - 4\pi P_1 q_1 (r_1+r_2)^2}.
 $$
 
 Average dielectric susceptibility change:
