@@ -27,7 +27,7 @@ The basic foundation for calculating the structural strength of supramolecular c
 For the pair **FTA₁ → FTA₂**:
 
 $$
-\chi_2 = \frac{4\pi P_2 q_2 (r_1+r_2)^2}{V_1 q_1 e - 4\pi P_2 q_2 (r_1+r_2)^2}.
+∆\chi_2 = \frac{4\pi P_2 q_2 (r_1+r_2)^2}{V_1 q_1 e - 4\pi P_2 q_2 (r_1+r_2)^2}.
 $$
 
 For the pair **FTA₂ → FTA₁** (analogously):
