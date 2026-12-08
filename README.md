@@ -9,7 +9,7 @@ DipolarCalc is a modular scientific software package for analytical calculation 
 | # | Module | Scope | Documentation |
 |---|--------|-------|---------------|
 | 1 | **DipoleMoment** | Polarization of a single FTA: bond dipole moment, triatomic-group dipole moment, FTA total dipole moment, polarized state | [→ Module 1](docs/module-1-dipole-moment/README.md) |
-| 2 | **PairwiseInteraction** | Pair interaction of FTAs: dielectric susceptibility, average dielectric susceptibility, potential energy of intermolecular interaction | [→ Module 2](docs/module-2-pairwise-interaction/README.md) |
+| 2 | **PairwiseInteraction** | Pair interaction of FTAs: of the change dielectric susceptibility, average dielectric susceptibility, potential energy of intermolecular interaction | [→ Module 2](docs/module-2-pairwise-interaction/README.md) |
 
 Both modules share the same FTA data model and can be used together or independently.
 
