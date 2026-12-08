@@ -42,13 +42,13 @@ $$
 \chi_{\text{avg}} = \frac{\chi_1 + \chi_2}{2}.
 $$
 
-### 2. The change in potential energy  $U$ of the pair interaction of FTA without electron-shell repulsion
+### 2. The change in potential energy  $∆U$ of the pair interaction of FTA without electron-shell repulsion
 
 $$
 ∆U = \frac{K q_1 q_2 e^2}{2 (r_1+r_2)(1+\chi_{\text{avg}})}.
 $$
 
-### 3. The change in potential energy $U$ of the pair interaction of FTA taking into account electron-shell repulsion
+### 3. The change in potential energy $∆U$ of the pair interaction of FTA taking into account electron-shell repulsion
 
 $$
 ∆U = \frac{K q_1 q_2 e^2}{2 (r_1+r_2)(1+\chi_{\text{avg}})}
