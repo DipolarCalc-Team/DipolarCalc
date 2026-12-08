@@ -66,7 +66,7 @@ $$
 | $q$ | FTA charge (relative ion charge) | $+1$ or $-1$ |
 | $e$ | Elementary charge | $1.602176634 \times 10^{-19}$ C |
 | $V$ | Valence of the central atom of the FTA (the $V_I$ parameter in the original notation) | dimensionless |
-| $\chi$ | Polarizability | dimensionless |
+| $\chi$ | dielectric susceptibility | dimensionless |
 | $K$ | Coulomb constant | $9 \times 10^{9}$ N·m²/C² |
 | $U$ | Potential interaction energy of FTA | J (= N·m) |
 
