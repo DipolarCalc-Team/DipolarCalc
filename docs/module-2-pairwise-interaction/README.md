@@ -39,7 +39,7 @@ $$
 Average dielectric susceptibility change:
 
 $$
-\chi_{\text{avg}} = \frac{\chi_1 + \chi_2}{2}.
+∆\chi_{\text{avg}} = \frac{\chi_1 + \chi_2}{2}.
 $$
 
 ### 2. The change in potential energy  $∆U$ of the pair interaction of FTA without electron-shell repulsion
