@@ -36,7 +36,7 @@ $$
 \chi_1 = \frac{4\pi P_1 q_1 (r_1+r_2)^2}{V_2 q_2 e - 4\pi P_1 q_1 (r_1+r_2)^2}.
 $$
 
-Average susceptibility change:
+Average dielectric susceptibility change:
 
 $$
 \chi_{\text{avg}} = \frac{\chi_1 + \chi_2}{2}.
