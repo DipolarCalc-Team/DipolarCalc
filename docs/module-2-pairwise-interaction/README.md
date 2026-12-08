@@ -79,7 +79,7 @@ $$
 The interface contains two linked tables:
 
 1. **FTA table** — the same FTA list as in [Module 1](../module-1-dipole-moment/README.md). Each FTA is characterized by name, $P$, $V$, $r$, and $q$.
-2. **Pair interaction table** — one row per selected pair, showing $\chi_1$, $\chi_2$, $\chi_{\text{avg}}$, and $U$.
+2. **Pair interaction table** — one row per selected pair, showing $∆\chi_1$, $\∆chi_2$, $∆\chi_{\text{avg}}$, and $∆U$.
 
 Additional features:
 
