@@ -68,7 +68,7 @@ $$
 | $V$ | Valence of the central atom of the FTA (the $V_I$ parameter in the original notation) | dimensionless |
 | $\chi$ | dielectric susceptibility | dimensionless |
 | $K$ | Coulomb constant | $9 \times 10^{9}$ N·m²/C² |
-| $U$ | Potential interaction energy of FTA | J (= N·m) |
+| $U$ | Potential interaction energy of FTA | J (N·m) |
 
 > **Note on notation.** The subscript in $V_1, V_2$ refers to FTA₁ and FTA₂, respectively. In the source article this parameter is written $V_I$ ("valence of the central atom").
 
