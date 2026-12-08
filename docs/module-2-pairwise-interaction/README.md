@@ -65,7 +65,7 @@ $$
 | $r$ | FTA radius | m (recalculation: 1 Å = 10⁻¹⁰ m) |
 | $q$ | FTA charge (relative ion charge) | $+1$ or $-1$ |
 | $e$ | Elementary charge | $1.602176634 \times 10^{-19}$ C |
-| $Vl$ | Valence of the central atom of the FTA (the $V_I$ parameter in the original notation) | dimensionless |
+| $Vl$ | Valence of the central atom of the FTA (the $Vl$ parameter in the original notation) | dimensionless |
 | $\chi$ | dielectric susceptibility | dimensionless |
 | $K$ | Coulomb constant | $9 \times 10^{9}$ N·m²/C² |
 | $U$ | Potential interaction energy of FTA | J (N·m) |
