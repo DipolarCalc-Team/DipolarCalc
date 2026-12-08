@@ -22,7 +22,7 @@ The basic foundation for calculating the structural strength of supramolecular c
 
 ## Algorithms for calculating parameters
 
-### 1. Polarizability $\chi$ in pair interaction of FTA
+### 1. Calculation of the change in dielectric susceptibility (Δχ) during pairwise interaction of hydrophilic FTAs
 
 For the pair **FTA₁ → FTA₂**:
 
